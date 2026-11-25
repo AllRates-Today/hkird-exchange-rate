@@ -1,0 +1,78 @@
+{
+  "name": "hkird-exchange-rate",
+  "version": "1.3.32",
+  "description": "Official Inland Revenue Department, Hong Kong (Hong Kong) quarterly exchange rates — 8 currencies vs HKD, history since 2006. Zero-dependency Node.js/TypeScript client.",
+  "keywords": [
+    "hkird",
+    "inland-revenue-department-hong-kong",
+    "inland",
+    "revenue",
+    "department",
+    "hong",
+    "kong",
+    "exchange-rate",
+    "exchange-rates",
+    "exchange-rate-api",
+    "exchangerate",
+    "exchange rate",
+    "exchange rates",
+    "hkd-exchange-rate",
+    "currency",
+    "forex",
+    "fx",
+    "hkd",
+    "currency-api",
+    "currency-exchange-rates",
+    "forex-api",
+    "currency-conversion",
+    "currency-exchange",
+    "currency-rates",
+    "tax-authority",
+    "official-rates",
+    "hong-kong",
+    "api",
+    "typescript",
+    "money",
+    "convert",
+    "conversion",
+    "exchange",
+    "rate",
+    "accounting",
+    "utilities",
+    "number",
+    "cart",
+    "ecommerce"
+  ],
+  "homepage": "https://allratestoday.com/tax-authority-rates-api/hkird/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AllRates-Today/hkird-exchange-rate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AllRates-Today/hkird-exchange-rate/issues"
+  },
+  "license": "MIT",
+  "author": "AllRatesToday <hello@allratestoday.com> (https://allratestoday.com)",
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.cjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false
+}
