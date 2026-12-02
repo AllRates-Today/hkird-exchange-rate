@@ -32,18 +32,18 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-10-01 by Inland Revenue Department, Hong Kong — 8 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-11-01 by Inland Revenue Department, Hong Kong — 8 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | HKD | average_12m | 5.4523 |
-| CAD | HKD | average_12m | 5.6434 |
-| CHF | HKD | average_12m | 9.797 |
-| EUR | HKD | average_12m | 9.0648 |
-| GBP | HKD | average_12m | 10.5017 |
-| HKD | CNY | average_12m | 0.879843 |
-| JPY | HKD | average_12m | 0.049587 |
-| USD | HKD | average_12m | 7.8238 |
+| AUD | HKD | average_12m | 5.4729 |
+| CAD | HKD | average_12m | 5.6414 |
+| CHF | HKD | average_12m | 9.7766 |
+| EUR | HKD | average_12m | 9.0381 |
+| GBP | HKD | average_12m | 10.5141 |
+| HKD | CNY | average_12m | 0.875265 |
+| JPY | HKD | average_12m | 0.049514 |
+| USD | HKD | average_12m | 7.8291 |
 
 </details>
 
